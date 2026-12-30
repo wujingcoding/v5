@@ -1,0 +1,27 @@
+{
+  "name":"dealer-atlas",
+  "private":true,
+  "version":"5.7.0",
+  "type":"module",
+  "scripts":{
+    "dev":"vite",
+    "build":"tsc --noEmit && vite build",
+    "check":"node tests/client.mjs",
+    "preview":"vite preview"
+  },
+  "dependencies":{
+    "echarts":"^6.0.0",
+    "lucide-react":"^0.577.0",
+    "react":"^19.2.4",
+    "react-dom":"^19.2.4"
+  },
+  "devDependencies":{
+    "@types/react":"^19.2.13",
+    "@types/react-dom":"^19.2.3",
+    "@vitejs/plugin-react":"^5.1.2",
+    "typescript":"^5.9.3",
+    "vite":"^7.3.1",
+    "playwright-core":"^1.58.2"
+  },
+  "engines":{"node":"^20.19.0 || >=22.12.0"}
+}

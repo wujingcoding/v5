@@ -1,0 +1,136 @@
+# V5 Linux 部署。先运行 python docker/configure.py 生成项目私有文件。
+name: dealer-atlas-v5
+
+x-application: &application
+  build:
+    context: .
+    dockerfile: Dockerfile
+  read_only: true
+  tmpfs:
+    - /tmp:mode=1777,size=256m
+  cap_drop: [ALL]
+  security_opt:
+    - no-new-privileges:true
+  networks: [internal]
+
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_HOST: localhost
+      MYSQL_ROOT_PASSWORD_FILE: /run/secrets/mysql_root
+    command: ["--mysqlx=OFF", "--secure-file-priv=NULL", "--skip-log-bin"]
+    secrets:
+      - mysql_root
+      - source: mysql_init
+        target: /docker-entrypoint-initdb.d/10-databases.sql
+    networks: [internal]
+    volumes:
+      - mysql_data:/var/lib/mysql
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "--host=127.0.0.1", "--protocol=tcp", "--silent"]
+      interval: 5s
+      timeout: 5s
+      start_period: 40s
+      retries: 30
+
+  init:
+    <<: *application
+    command: ["init"]
+    environment:
+      V5_DB: external
+    depends_on:
+      mysql:
+        condition: service_healthy
+    secrets: [migrate, seed]
+    restart: "no"
+
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "/run/secrets/redis_config"]
+    networks: [internal]
+    secrets: [redis_config, redis]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "REDISCLI_AUTH=$$(cat /run/secrets/redis) redis-cli ping | grep -q PONG"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  qdrant:
+    image: qdrant/qdrant:v1.21.0
+    environment:
+      RUN_MODE: production
+      QDRANT__TELEMETRY_DISABLED: "true"
+    secrets:
+      - source: qdrant_config
+        target: /qdrant/config/production.yaml
+    networks: [internal]
+    volumes:
+      - qdrant_data:/qdrant/storage
+    restart: unless-stopped
+
+  api:
+    <<: *application
+    command: ["serve"]
+    environment:
+      V5_DB: external
+      AGENT_MODE: "${ATLAS_MODE:-demo}"
+      QWEN_API_URL: "${ATLAS_QWEN_URL:-}"
+      QWEN_DEFAULT_MODEL: "${ATLAS_QWEN_MODEL:-aiyy-dashscope/qwen-plus}"
+      QWEN_PLAN_FORMAT: "${ATLAS_PLAN_FORMAT:-tool}"
+      SECURE_COOKIE: "${ATLAS_SECURE_COOKIE:-0}"
+    secrets: [app, data, checkpoint, redis, qdrant, qwen_key]
+    networks: [internal, web]
+    depends_on:
+      init:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+    ports:
+      - "127.0.0.1:${ATLAS_PORT:-8115}:8115"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as r; r.urlopen('http://127.0.0.1:8115/', timeout=4)"]
+      interval: 15s
+      timeout: 6s
+      start_period: 60s
+      retries: 6
+
+networks:
+  internal:
+    internal: true
+  web: {}
+
+volumes:
+  mysql_data: {}
+  qdrant_data: {}
+
+secrets:
+  mysql_root:
+    file: ./.local/docker/mysql_root
+  mysql_init:
+    file: ./.local/docker/bootstrap.sql
+  migrate:
+    file: ./.local/docker/migrate
+  seed:
+    file: ./.local/docker/seed
+  app:
+    file: ./.local/docker/app
+  data:
+    file: ./.local/docker/data
+  checkpoint:
+    file: ./.local/docker/checkpoint
+  redis:
+    file: ./.local/docker/redis
+  redis_config:
+    file: ./.local/docker/redis.conf
+  qdrant:
+    file: ./.local/docker/qdrant
+  qdrant_config:
+    file: ./.local/docker/qdrant.yaml
+  qwen_key:
+    file: ./.local/docker/qwen_key

@@ -1,0 +1,12 @@
+.local/
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+*.egg-info/
+*.log
+.coverage
+.ruff_cache/

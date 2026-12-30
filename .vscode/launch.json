@@ -1,0 +1,82 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "V5 分阶段实验（选择 5.0 到 5.7）",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "stages",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "${input:stage}",
+        "--demo"
+      ],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONUTF8": "1",
+        "V5_DB": "mysql"
+      },
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "V5 网页与后端（独立 MySQL）",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "backend.main:app",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8115"
+      ],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONUTF8": "1",
+        "V5_DB": "mysql"
+      },
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "preLaunchTask": "V5 准备教学实例"
+    },
+    {
+      "name": "V5 后端测试",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "-q",
+        "tests/test_app.py"
+      ],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONUTF8": "1",
+        "V5_DB": "mysql"
+      },
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ],
+  "inputs": [
+    {
+      "id": "stage",
+      "type": "pickString",
+      "description": "选择学习阶段",
+      "options": [
+        "5.0",
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "all"
+      ],
+      "default": "5.0"
+    }
+  ]
+}

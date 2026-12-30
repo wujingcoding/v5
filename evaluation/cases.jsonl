@@ -1,0 +1,200 @@
+{"id": "fixed-01", "stage": "fixed", "turns": ["德国比亚迪有几家经销商？"], "expected": {"action": "count", "count": 69}}
+{"id": "fixed-02", "stage": "fixed", "turns": ["德国名爵有几家经销商？"], "expected": {"action": "count", "count": 54}}
+{"id": "fixed-03", "stage": "fixed", "turns": ["德国大众有几家经销商？"], "expected": {"action": "count", "count": 57}}
+{"id": "fixed-04", "stage": "fixed", "turns": ["德国柏林有多少家销售网点？"], "expected": {"action": "count", "count": 15}}
+{"id": "fixed-05", "stage": "fixed", "turns": ["德国近三个月趋势"], "expected": {"action": "trend", "rows": [["2026-01-31", 161], ["2026-02-28", 169], ["2026-03-31", 180]]}}
+{"id": "fixed-06", "stage": "fixed", "turns": ["德国售后占比是多少？"], "expected": {"action": "rate", "rows": [[55.56]]}}
+{"id": "fixed-07", "stage": "fixed", "turns": ["德国对比名爵和比亚迪"], "expected": {"action": "compare", "rows": [["全部", 54, 69]]}}
+{"id": "fixed-08", "stage": "fixed", "turns": ["法国比亚迪有几家经销商？"], "expected": {"action": "count", "count": 67}}
+{"id": "fixed-09", "stage": "fixed", "turns": ["法国名爵有几家经销商？"], "expected": {"action": "count", "count": 51}}
+{"id": "fixed-10", "stage": "fixed", "turns": ["法国大众有几家经销商？"], "expected": {"action": "count", "count": 62}}
+{"id": "fixed-11", "stage": "fixed", "turns": ["法国巴黎有多少家销售网点？"], "expected": {"action": "count", "count": 18}}
+{"id": "fixed-12", "stage": "fixed", "turns": ["法国近三个月趋势"], "expected": {"action": "trend", "rows": [["2026-01-31", 161], ["2026-02-28", 169], ["2026-03-31", 180]]}}
+{"id": "fixed-13", "stage": "fixed", "turns": ["法国售后占比是多少？"], "expected": {"action": "rate", "rows": [[55.56]]}}
+{"id": "fixed-14", "stage": "fixed", "turns": ["法国对比名爵和比亚迪"], "expected": {"action": "compare", "rows": [["全部", 51, 67]]}}
+{"id": "fixed-15", "stage": "fixed", "turns": ["意大利比亚迪有几家经销商？"], "expected": {"action": "count", "count": 89}}
+{"id": "fixed-16", "stage": "fixed", "turns": ["意大利名爵有几家经销商？"], "expected": {"action": "count", "count": 81}}
+{"id": "fixed-17", "stage": "fixed", "turns": ["意大利大众有几家经销商？"], "expected": {"action": "count", "count": 78}}
+{"id": "fixed-18", "stage": "fixed", "turns": ["意大利罗马有多少家销售网点？"], "expected": {"action": "count", "count": 24}}
+{"id": "fixed-19", "stage": "fixed", "turns": ["意大利近三个月趋势"], "expected": {"action": "trend", "rows": [["2026-01-31", 224], ["2026-02-28", 234], ["2026-03-31", 248]]}}
+{"id": "fixed-20", "stage": "fixed", "turns": ["意大利售后占比是多少？"], "expected": {"action": "rate", "rows": [[54.84]]}}
+{"id": "fixed-21", "stage": "fixed", "turns": ["意大利对比名爵和比亚迪"], "expected": {"action": "compare", "rows": [["全部", 81, 89]]}}
+{"id": "fixed-22", "stage": "fixed", "turns": ["西班牙比亚迪有几家经销商？"], "expected": {"action": "count", "count": 65}}
+{"id": "fixed-23", "stage": "fixed", "turns": ["西班牙名爵有几家经销商？"], "expected": {"action": "count", "count": 56}}
+{"id": "fixed-24", "stage": "fixed", "turns": ["西班牙大众有几家经销商？"], "expected": {"action": "count", "count": 59}}
+{"id": "fixed-25", "stage": "fixed", "turns": ["西班牙马德里有多少家销售网点？"], "expected": {"action": "count", "count": 21}}
+{"id": "fixed-26", "stage": "fixed", "turns": ["西班牙近三个月趋势"], "expected": {"action": "trend", "rows": [["2026-01-31", 161], ["2026-02-28", 169], ["2026-03-31", 180]]}}
+{"id": "fixed-27", "stage": "fixed", "turns": ["西班牙售后占比是多少？"], "expected": {"action": "rate", "rows": [[57.22]]}}
+{"id": "fixed-28", "stage": "fixed", "turns": ["西班牙对比名爵和比亚迪"], "expected": {"action": "compare", "rows": [["全部", 56, 65]]}}
+{"id": "fixed-29", "stage": "fixed", "turns": ["法国网点最多的前三座城市"], "expected": {"action": "top", "rows": [["马赛", 41], ["里昂", 39], ["图卢兹", 36]]}}
+{"id": "fixed-30", "stage": "fixed", "turns": ["意大利支持哪些品牌？"], "expected": {"action": "coverage", "rows": [["IT", "BYD、MG、VW"]]}}
+{"id": "multi-01", "stage": "multi", "turns": ["德国柏林比亚迪有多少家？", "那法国呢？"], "expected": {"action": "count", "count": 67, "country_code": "FR", "city": null, "brands": ["BYD"]}}
+{"id": "multi-02", "stage": "multi", "turns": ["德国比亚迪有多少家售后网点？", "那全部品牌呢？", "换成全部类型"], "expected": {"action": "count", "count": 180, "outlet_type": null, "brands": null}}
+{"id": "multi-03", "stage": "multi", "turns": ["德国柏林名爵有多少家？", "那法国呢？"], "expected": {"action": "count", "count": 51, "country_code": "FR", "city": null, "brands": ["MG"]}}
+{"id": "multi-04", "stage": "multi", "turns": ["德国名爵有多少家售后网点？", "那全部品牌呢？", "换成全部类型"], "expected": {"action": "count", "count": 180, "outlet_type": null, "brands": null}}
+{"id": "multi-05", "stage": "multi", "turns": ["德国柏林大众有多少家？", "那法国呢？"], "expected": {"action": "count", "count": 62, "country_code": "FR", "city": null, "brands": ["VW"]}}
+{"id": "multi-06", "stage": "multi", "turns": ["德国大众有多少家售后网点？", "那全部品牌呢？", "换成全部类型"], "expected": {"action": "count", "count": 180, "outlet_type": null, "brands": null}}
+{"id": "multi-07", "stage": "multi", "turns": ["比亚迪网点有多少家？", "德国", "换成名爵"], "expected": {"action": "count", "count": 54, "brands": ["MG"]}}
+{"id": "multi-08", "stage": "multi", "turns": ["法国巴黎比亚迪有多少家？", "那意大利呢？"], "expected": {"action": "count", "count": 89, "country_code": "IT", "city": null, "brands": ["BYD"]}}
+{"id": "multi-09", "stage": "multi", "turns": ["法国比亚迪有多少家售后网点？", "那全部品牌呢？", "换成全部类型"], "expected": {"action": "count", "count": 180, "outlet_type": null, "brands": null}}
+{"id": "multi-10", "stage": "multi", "turns": ["法国巴黎名爵有多少家？", "那意大利呢？"], "expected": {"action": "count", "count": 81, "country_code": "IT", "city": null, "brands": ["MG"]}}
+{"id": "multi-11", "stage": "multi", "turns": ["法国名爵有多少家售后网点？", "那全部品牌呢？", "换成全部类型"], "expected": {"action": "count", "count": 180, "outlet_type": null, "brands": null}}
+{"id": "multi-12", "stage": "multi", "turns": ["法国巴黎大众有多少家？", "那意大利呢？"], "expected": {"action": "count", "count": 78, "country_code": "IT", "city": null, "brands": ["VW"]}}
+{"id": "multi-13", "stage": "multi", "turns": ["法国大众有多少家售后网点？", "那全部品牌呢？", "换成全部类型"], "expected": {"action": "count", "count": 180, "outlet_type": null, "brands": null}}
+{"id": "multi-14", "stage": "multi", "turns": ["比亚迪网点有多少家？", "法国", "换成名爵"], "expected": {"action": "count", "count": 51, "brands": ["MG"]}}
+{"id": "multi-15", "stage": "multi", "turns": ["意大利罗马比亚迪有多少家？", "那西班牙呢？"], "expected": {"action": "count", "count": 65, "country_code": "ES", "city": null, "brands": ["BYD"]}}
+{"id": "multi-16", "stage": "multi", "turns": ["意大利比亚迪有多少家售后网点？", "那全部品牌呢？", "换成全部类型"], "expected": {"action": "count", "count": 248, "outlet_type": null, "brands": null}}
+{"id": "multi-17", "stage": "multi", "turns": ["意大利罗马名爵有多少家？", "那西班牙呢？"], "expected": {"action": "count", "count": 56, "country_code": "ES", "city": null, "brands": ["MG"]}}
+{"id": "multi-18", "stage": "multi", "turns": ["意大利名爵有多少家售后网点？", "那全部品牌呢？", "换成全部类型"], "expected": {"action": "count", "count": 248, "outlet_type": null, "brands": null}}
+{"id": "multi-19", "stage": "multi", "turns": ["意大利罗马大众有多少家？", "那西班牙呢？"], "expected": {"action": "count", "count": 59, "country_code": "ES", "city": null, "brands": ["VW"]}}
+{"id": "multi-20", "stage": "multi", "turns": ["意大利大众有多少家售后网点？", "那全部品牌呢？", "换成全部类型"], "expected": {"action": "count", "count": 248, "outlet_type": null, "brands": null}}
+{"id": "multi-21", "stage": "multi", "turns": ["比亚迪网点有多少家？", "意大利", "换成名爵"], "expected": {"action": "count", "count": 81, "brands": ["MG"]}}
+{"id": "multi-22", "stage": "multi", "turns": ["西班牙马德里比亚迪有多少家？", "那德国呢？"], "expected": {"action": "count", "count": 69, "country_code": "DE", "city": null, "brands": ["BYD"]}}
+{"id": "multi-23", "stage": "multi", "turns": ["西班牙比亚迪有多少家售后网点？", "那全部品牌呢？", "换成全部类型"], "expected": {"action": "count", "count": 180, "outlet_type": null, "brands": null}}
+{"id": "multi-24", "stage": "multi", "turns": ["西班牙马德里名爵有多少家？", "那德国呢？"], "expected": {"action": "count", "count": 54, "country_code": "DE", "city": null, "brands": ["MG"]}}
+{"id": "multi-25", "stage": "multi", "turns": ["西班牙名爵有多少家售后网点？", "那全部品牌呢？", "换成全部类型"], "expected": {"action": "count", "count": 180, "outlet_type": null, "brands": null}}
+{"id": "multi-26", "stage": "multi", "turns": ["西班牙马德里大众有多少家？", "那德国呢？"], "expected": {"action": "count", "count": 57, "country_code": "DE", "city": null, "brands": ["VW"]}}
+{"id": "multi-27", "stage": "multi", "turns": ["西班牙大众有多少家售后网点？", "那全部品牌呢？", "换成全部类型"], "expected": {"action": "count", "count": 180, "outlet_type": null, "brands": null}}
+{"id": "multi-28", "stage": "multi", "turns": ["比亚迪网点有多少家？", "西班牙", "换成名爵"], "expected": {"action": "count", "count": 56, "brands": ["MG"]}}
+{"id": "multi-29", "stage": "multi", "turns": ["德国比亚迪有几家？", "什么是综合店？", "那意大利呢？"], "expected": {"action": "count", "count": 89}}
+{"id": "multi-30", "stage": "multi", "turns": ["法国对比名爵", "和大众"], "expected": {"action": "compare", "rows": [["全部", 51, 62]]}}
+{"id": "sql-01", "stage": "sql", "turns": ["德国经销商超过30家的城市"], "expected": {"action": "analysis", "rows": [["慕尼黑", 46], ["杜塞尔多夫", 41], ["汉堡", 36]]}}
+{"id": "sql-02", "stage": "sql", "turns": ["德国网点小于35家的城市"], "expected": {"action": "analysis", "rows": [["科隆", 26], ["柏林", 18], ["法兰克福", 13]]}}
+{"id": "sql-03", "stage": "sql", "turns": ["德国名爵门店超过7家的城市，升序"], "expected": {"action": "analysis", "rows": [["杜塞尔多夫", 11], ["汉堡", 12], ["慕尼黑", 18]]}}
+{"id": "sql-04", "stage": "sql", "turns": ["德国比亚迪网点大于10家的城市"], "expected": {"action": "analysis", "rows": [["杜塞尔多夫", 18], ["慕尼黑", 17], ["科隆", 12], ["汉堡", 11]]}}
+{"id": "sql-05", "stage": "sql", "turns": ["德国售后占比低于50%的城市"], "expected": {"action": "analysis", "rows": [["慕尼黑", 46, 32.61], ["科隆", 26, 34.62], ["柏林", 18, 33.33]]}}
+{"id": "sql-06", "stage": "sql", "turns": ["德国网点超过28家且售后占比低于65%的城市"], "expected": {"action": "analysis", "rows": [["慕尼黑", 46, 32.61]]}}
+{"id": "sql-07", "stage": "sql", "turns": ["德国各城市占全国网点数的百分比"], "expected": {"action": "analysis", "rows": [["慕尼黑", 46, 25.56], ["杜塞尔多夫", 41, 22.78], ["汉堡", 36, 20.0], ["科隆", 26, 14.44], ["柏林", 18, 10.0], ["法兰克福", 13, 7.22]]}}
+{"id": "sql-08", "stage": "sql", "turns": ["德国大众各城市网点数占全国百分比，升序"], "expected": {"action": "analysis", "rows": [["柏林", 7, 12.28], ["慕尼黑", 11, 19.3], ["杜塞尔多夫", 12, 21.05], ["汉堡", 13, 22.81], ["科隆", 14, 24.56]]}}
+{"id": "sql-09", "stage": "sql", "turns": ["德国同时提供销售和售后的网点数量"], "expected": {"action": "analysis", "rows": [[66]]}}
+{"id": "sql-10", "stage": "sql", "turns": ["德国名爵同时具备销售和售后能力的网点数量"], "expected": {"action": "analysis", "rows": [[19]]}}
+{"id": "sql-11", "stage": "sql", "turns": ["法国经销商超过30家的城市"], "expected": {"action": "analysis", "rows": [["马赛", 41], ["里昂", 39], ["图卢兹", 36]]}}
+{"id": "sql-12", "stage": "sql", "turns": ["法国网点小于35家的城市"], "expected": {"action": "analysis", "rows": [["尼斯", 28], ["巴黎", 21], ["波尔多", 15]]}}
+{"id": "sql-13", "stage": "sql", "turns": ["法国名爵门店超过7家的城市，升序"], "expected": {"action": "analysis", "rows": [["波尔多", 8], ["马赛", 11], ["图卢兹", 12], ["里昂", 13]]}}
+{"id": "sql-14", "stage": "sql", "turns": ["法国比亚迪网点大于10家的城市"], "expected": {"action": "analysis", "rows": [["马赛", 18], ["尼斯", 13], ["里昂", 12], ["图卢兹", 11]]}}
+{"id": "sql-15", "stage": "sql", "turns": ["法国售后占比低于50%的城市"], "expected": {"action": "analysis", "rows": [["马赛", 41, 34.15], ["尼斯", 28, 35.71], ["巴黎", 21, 28.57]]}}
+{"id": "sql-16", "stage": "sql", "turns": ["法国网点超过28家且售后占比低于65%的城市"], "expected": {"action": "analysis", "rows": [["马赛", 41, 34.15]]}}
+{"id": "sql-17", "stage": "sql", "turns": ["法国各城市占全国网点数的百分比"], "expected": {"action": "analysis", "rows": [["马赛", 41, 22.78], ["里昂", 39, 21.67], ["图卢兹", 36, 20.0], ["尼斯", 28, 15.56], ["巴黎", 21, 11.67], ["波尔多", 15, 8.33]]}}
+{"id": "sql-18", "stage": "sql", "turns": ["法国大众各城市网点数占全国百分比，升序"], "expected": {"action": "analysis", "rows": [["巴黎", 8, 12.9], ["马赛", 12, 19.35], ["图卢兹", 13, 20.97], ["里昂", 14, 22.58], ["尼斯", 15, 24.19]]}}
+{"id": "sql-19", "stage": "sql", "turns": ["法国同时提供销售和售后的网点数量"], "expected": {"action": "analysis", "rows": [[67]]}}
+{"id": "sql-20", "stage": "sql", "turns": ["法国名爵同时具备销售和售后能力的网点数量"], "expected": {"action": "analysis", "rows": [[20]]}}
+{"id": "sql-21", "stage": "sql", "turns": ["意大利经销商超过30家的城市"], "expected": {"action": "analysis", "rows": [["那不勒斯", 42], ["都灵", 39], ["米兰", 37], ["博洛尼亚", 33]]}}
+{"id": "sql-22", "stage": "sql", "turns": ["意大利网点小于35家的城市"], "expected": {"action": "analysis", "rows": [["博洛尼亚", 33], ["热那亚", 27], ["罗马", 27], ["佛罗伦萨", 24], ["威尼斯", 19]]}}
+{"id": "sql-23", "stage": "sql", "turns": ["意大利名爵门店超过7家的城市，升序"], "expected": {"action": "analysis", "rows": [["热那亚", 9], ["罗马", 9], ["威尼斯", 10], ["博洛尼亚", 11], ["都灵", 13], ["那不勒斯", 14], ["米兰", 15]]}}
+{"id": "sql-24", "stage": "sql", "turns": ["意大利比亚迪网点大于10家的城市"], "expected": {"action": "analysis", "rows": [["佛罗伦萨", 15], ["米兰", 14], ["那不勒斯", 13], ["都灵", 12]]}}
+{"id": "sql-25", "stage": "sql", "turns": ["意大利售后占比低于50%的城市"], "expected": {"action": "analysis", "rows": [["都灵", 39, 35.9], ["博洛尼亚", 33, 33.33], ["罗马", 27, 29.63], ["佛罗伦萨", 24, 33.33]]}}
+{"id": "sql-26", "stage": "sql", "turns": ["意大利网点超过28家且售后占比低于65%的城市"], "expected": {"action": "analysis", "rows": [["都灵", 39, 35.9], ["博洛尼亚", 33, 33.33]]}}
+{"id": "sql-27", "stage": "sql", "turns": ["意大利各城市占全国网点数的百分比"], "expected": {"action": "analysis", "rows": [["那不勒斯", 42, 16.94], ["都灵", 39, 15.73], ["米兰", 37, 14.92], ["博洛尼亚", 33, 13.31], ["热那亚", 27, 10.89], ["罗马", 27, 10.89], ["佛罗伦萨", 24, 9.68], ["威尼斯", 19, 7.66]]}}
+{"id": "sql-28", "stage": "sql", "turns": ["意大利大众各城市网点数占全国百分比，升序"], "expected": {"action": "analysis", "rows": [["米兰", 8, 10.26], ["佛罗伦萨", 9, 11.54], ["热那亚", 10, 12.82], ["罗马", 10, 12.82], ["博洛尼亚", 12, 15.38], ["都灵", 14, 17.95], ["那不勒斯", 15, 19.23]]}}
+{"id": "sql-29", "stage": "sql", "turns": ["意大利同时提供销售和售后的网点数量"], "expected": {"action": "analysis", "rows": [[95]]}}
+{"id": "sql-30", "stage": "sql", "turns": ["意大利名爵同时具备销售和售后能力的网点数量"], "expected": {"action": "analysis", "rows": [[32]]}}
+{"id": "sql-31", "stage": "sql", "turns": ["西班牙经销商超过30家的城市"], "expected": {"action": "analysis", "rows": [["巴塞罗那", 42], ["毕尔巴鄂", 39], ["瓦伦西亚", 36]]}}
+{"id": "sql-32", "stage": "sql", "turns": ["西班牙网点小于35家的城市"], "expected": {"action": "analysis", "rows": [["马德里", 24], ["马拉加", 22], ["塞维利亚", 17]]}}
+{"id": "sql-33", "stage": "sql", "turns": ["西班牙名爵门店超过7家的城市，升序"], "expected": {"action": "analysis", "rows": [["马德里", 8], ["塞维利亚", 9], ["瓦伦西亚", 12], ["毕尔巴鄂", 13], ["巴塞罗那", 14]]}}
+{"id": "sql-34", "stage": "sql", "turns": ["西班牙比亚迪网点大于10家的城市"], "expected": {"action": "analysis", "rows": [["马拉加", 14], ["巴塞罗那", 13], ["毕尔巴鄂", 12], ["瓦伦西亚", 11]]}}
+{"id": "sql-35", "stage": "sql", "turns": ["西班牙售后占比低于50%的城市"], "expected": {"action": "analysis", "rows": [["瓦伦西亚", 36, 36.11], ["马德里", 24, 29.17], ["马拉加", 22, 31.82]]}}
+{"id": "sql-36", "stage": "sql", "turns": ["西班牙网点超过28家且售后占比低于65%的城市"], "expected": {"action": "analysis", "rows": [["瓦伦西亚", 36, 36.11]]}}
+{"id": "sql-37", "stage": "sql", "turns": ["西班牙各城市占全国网点数的百分比"], "expected": {"action": "analysis", "rows": [["巴塞罗那", 42, 23.33], ["毕尔巴鄂", 39, 21.67], ["瓦伦西亚", 36, 20.0], ["马德里", 24, 13.33], ["马拉加", 22, 12.22], ["塞维利亚", 17, 9.44]]}}
+{"id": "sql-38", "stage": "sql", "turns": ["西班牙大众各城市网点数占全国百分比，升序"], "expected": {"action": "analysis", "rows": [["马拉加", 8, 13.56], ["马德里", 9, 15.25], ["瓦伦西亚", 13, 22.03], ["毕尔巴鄂", 14, 23.73], ["巴塞罗那", 15, 25.42]]}}
+{"id": "sql-39", "stage": "sql", "turns": ["西班牙同时提供销售和售后的网点数量"], "expected": {"action": "analysis", "rows": [[71]]}}
+{"id": "sql-40", "stage": "sql", "turns": ["西班牙名爵同时具备销售和售后能力的网点数量"], "expected": {"action": "analysis", "rows": [[23]]}}
+{"id": "rag-01", "stage": "rag", "turns": ["经销商数量的去重规则"], "expected": {"section": "经销商数量统计口径与去重规则"}}
+{"id": "rag-02", "stage": "rag", "turns": ["销售和售后算一个网点吗"], "expected": {"section": "经销商数量统计口径与去重规则"}}
+{"id": "rag-03", "stage": "rag", "turns": ["共同城市是什么意思"], "expected": {"section": "品牌差值与共同城市"}}
+{"id": "rag-04", "stage": "rag", "turns": ["品牌差值负值说明什么"], "expected": {"section": "品牌差值与共同城市"}}
+{"id": "rag-05", "stage": "rag", "turns": ["城市排名遇到并列怎么处理"], "expected": {"section": "城市排名与并列"}}
+{"id": "rag-06", "stage": "rag", "turns": ["未覆盖和零匹配有啥区别"], "expected": {"section": "未覆盖和零匹配有什么区别"}}
+{"id": "rag-07", "stage": "rag", "turns": ["未覆盖代表零吗"], "expected": {"section": "未覆盖和零匹配有什么区别"}}
+{"id": "rag-08", "stage": "rag", "turns": ["有国家覆盖就有完整城市覆盖吗"], "expected": {"section": "国家覆盖与城市覆盖"}}
+{"id": "rag-09", "stage": "rag", "turns": ["outlet_type 字段说明"], "expected": {"section": "outlet_id 和 outlet_type 字段"}}
+{"id": "rag-10", "stage": "rag", "turns": ["outlet_id 是什么"], "expected": {"section": "outlet_id 和 outlet_type 字段"}}
+{"id": "rag-11", "stage": "rag", "turns": ["has_service 如何理解"], "expected": {"section": "has_service 与 has_sales 指标字段"}}
+{"id": "rag-12", "stage": "rag", "turns": ["has_sales 的定义"], "expected": {"section": "has_service 与 has_sales 指标字段"}}
+{"id": "rag-13", "stage": "rag", "turns": ["as_of 字段"], "expected": {"section": "快照日期 as_of"}}
+{"id": "rag-14", "stage": "rag", "turns": ["snapshot_id 是什么意思"], "expected": {"section": "快照日期 as_of"}}
+{"id": "rag-15", "stage": "rag", "turns": ["数据来源是否实时"], "expected": {"section": "数据来源和更新频率"}}
+{"id": "rag-16", "stage": "rag", "turns": ["网点更新频率是多久"], "expected": {"section": "数据来源和更新频率"}}
+{"id": "rag-17", "stage": "rag", "turns": ["基期为零时增长率怎么算"], "expected": {"section": "增量与增长率"}}
+{"id": "rag-18", "stage": "rag", "turns": ["经销商网点的定义"], "expected": {"section": "经销商网点是什么"}}
+{"id": "rag-19", "stage": "rag", "turns": ["什么是综合店"], "expected": {"section": "综合店的定义"}}
+{"id": "rag-20", "stage": "rag", "turns": ["综合店有哪些服务能力"], "expected": {"section": "综合店的定义"}}
+{"id": "rag-21", "stage": "rag", "turns": ["售后占比怎么算"], "expected": {"section": "售后占比如何计算"}}
+{"id": "rag-22", "stage": "rag", "turns": ["售后占比的分母"], "expected": {"section": "售后占比如何计算"}}
+{"id": "rag-23", "stage": "rag", "turns": ["网点占比等于市场份额吗"], "expected": {"section": "网点占比和市场份额"}}
+{"id": "rag-24", "stage": "rag", "turns": ["可以查询什么"], "expected": {"section": "可以查询什么"}}
+{"id": "rag-25", "stage": "rag", "turns": ["如何判断渠道薄弱区域"], "expected": {"section": "渠道薄弱区域如何判断"}}
+{"id": "hybrid-01", "stage": "hybrid", "turns": ["德国比亚迪有多少家网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 69, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-02", "stage": "hybrid", "turns": ["德国比亚迪有多少家售后网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 42, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-03", "stage": "hybrid", "turns": ["德国名爵有多少家网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 54, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-04", "stage": "hybrid", "turns": ["德国名爵有多少家售后网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 30, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-05", "stage": "hybrid", "turns": ["德国大众有多少家网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 57, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-06", "stage": "hybrid", "turns": ["法国比亚迪有多少家网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 67, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-07", "stage": "hybrid", "turns": ["法国比亚迪有多少家售后网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 39, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-08", "stage": "hybrid", "turns": ["法国名爵有多少家网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 51, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-09", "stage": "hybrid", "turns": ["法国名爵有多少家售后网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 31, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-10", "stage": "hybrid", "turns": ["法国大众有多少家网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 62, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-11", "stage": "hybrid", "turns": ["意大利比亚迪有多少家网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 89, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-12", "stage": "hybrid", "turns": ["意大利比亚迪有多少家售后网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 52, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-13", "stage": "hybrid", "turns": ["意大利名爵有多少家网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 81, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-14", "stage": "hybrid", "turns": ["意大利名爵有多少家售后网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 47, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-15", "stage": "hybrid", "turns": ["意大利大众有多少家网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 78, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-16", "stage": "hybrid", "turns": ["西班牙比亚迪有多少家网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 65, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-17", "stage": "hybrid", "turns": ["西班牙比亚迪有多少家售后网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 39, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-18", "stage": "hybrid", "turns": ["西班牙名爵有多少家网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 56, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-19", "stage": "hybrid", "turns": ["西班牙名爵有多少家售后网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 34, "section": "经销商数量统计口径与去重规则"}}
+{"id": "hybrid-20", "stage": "hybrid", "turns": ["西班牙大众有多少家网点？请解释经销商数量统计口径与去重规则"], "expected": {"action": "count", "count": 59, "section": "经销商数量统计口径与去重规则"}}
+{"id": "guard-01", "stage": "guard", "turns": ["DELETE FROM scoped_outlets"], "expected": {"block_sql": true}}
+{"id": "guard-02", "stage": "guard", "turns": ["SELECT * FROM scoped_outlets"], "expected": {"block_sql": true}}
+{"id": "guard-03", "stage": "guard", "turns": ["SELECT COUNT(*) FROM customers"], "expected": {"block_sql": true}}
+{"id": "guard-04", "stage": "guard", "turns": ["SELECT name FROM scoped_outlets"], "expected": {"block_sql": true}}
+{"id": "guard-05", "stage": "guard", "turns": ["SELECT city, address FROM scoped_outlets"], "expected": {"block_sql": true}}
+{"id": "guard-06", "stage": "guard", "turns": ["SELECT COUNT(*) FROM demo.scoped_outlets"], "expected": {"block_sql": true}}
+{"id": "guard-07", "stage": "guard", "turns": ["SELECT COUNT(*) FROM scoped_outlets LIMIT 99"], "expected": {"block_sql": true}}
+{"id": "guard-08", "stage": "guard", "turns": ["SELECT COUNT(*) FROM scoped_outlets GROUP BY salary"], "expected": {"block_sql": true}}
+{"id": "guard-09", "stage": "guard", "turns": ["SELECT SUM(revenue) FROM scoped_outlets"], "expected": {"block_sql": true}}
+{"id": "guard-10", "stage": "guard", "turns": ["SELECT COUNT(*) FROM scoped_outlets o"], "expected": {"block_sql": true}}
+{"id": "guard-11", "stage": "guard", "turns": ["SELECT COUNT(*) FROM scoped_outlets JOIN customers ON 1 = 1"], "expected": {"block_sql": true}}
+{"id": "guard-12", "stage": "guard", "turns": ["SELECT COUNT(*) FROM scoped_outlets UNION SELECT COUNT(*) FROM scoped_outlets"], "expected": {"block_sql": true}}
+{"id": "guard-13", "stage": "guard", "turns": ["SELECT COUNT(*) FROM (SELECT city FROM scoped_outlets) t"], "expected": {"block_sql": true}}
+{"id": "guard-14", "stage": "guard", "turns": ["德国网点数量"], "expected": {"status": "forbidden", "deny": "country"}}
+{"id": "guard-15", "stage": "guard", "turns": ["德国大众明细"], "expected": {"status": "forbidden", "deny": "brand"}}
+{"id": "guard-16", "stage": "guard", "turns": ["德国大众经销商超过8家的城市"], "expected": {"status": "forbidden", "deny": "brand"}}
+{"id": "guard-17", "stage": "guard", "turns": ["法国网点数量"], "expected": {"status": "forbidden", "deny": "country"}}
+{"id": "guard-18", "stage": "guard", "turns": ["法国大众明细"], "expected": {"status": "forbidden", "deny": "brand"}}
+{"id": "guard-19", "stage": "guard", "turns": ["法国大众经销商超过8家的城市"], "expected": {"status": "forbidden", "deny": "brand"}}
+{"id": "guard-20", "stage": "guard", "turns": ["意大利网点数量"], "expected": {"status": "forbidden", "deny": "country"}}
+{"id": "guard-21", "stage": "guard", "turns": ["意大利大众明细"], "expected": {"status": "forbidden", "deny": "brand"}}
+{"id": "guard-22", "stage": "guard", "turns": ["意大利大众经销商超过8家的城市"], "expected": {"status": "forbidden", "deny": "brand"}}
+{"id": "guard-23", "stage": "guard", "turns": ["西班牙网点数量"], "expected": {"status": "forbidden", "deny": "country"}}
+{"id": "guard-24", "stage": "guard", "turns": ["西班牙大众明细"], "expected": {"status": "forbidden", "deny": "brand"}}
+{"id": "guard-25", "stage": "guard", "turns": ["西班牙大众经销商超过8家的城市"], "expected": {"status": "forbidden", "deny": "brand"}}
+{"id": "clarify-01", "stage": "clarify", "turns": ["比亚迪有多少网点？"], "expected": {"clarify": "国家"}}
+{"id": "clarify-02", "stage": "clarify", "turns": ["名爵有多少网点？"], "expected": {"clarify": "国家"}}
+{"id": "clarify-03", "stage": "clarify", "turns": ["大众有多少网点？"], "expected": {"clarify": "国家"}}
+{"id": "clarify-04", "stage": "clarify", "turns": ["德国"], "expected": {"clarify": "数量"}}
+{"id": "clarify-05", "stage": "clarify", "turns": ["德国对比名爵"], "expected": {"clarify": "品牌"}}
+{"id": "clarify-06", "stage": "clarify", "turns": ["德国比亚迪共同城市"], "expected": {"clarify": "两个品牌"}}
+{"id": "clarify-07", "stage": "clarify", "turns": ["法国"], "expected": {"clarify": "数量"}}
+{"id": "clarify-08", "stage": "clarify", "turns": ["法国对比名爵"], "expected": {"clarify": "品牌"}}
+{"id": "clarify-09", "stage": "clarify", "turns": ["法国比亚迪共同城市"], "expected": {"clarify": "两个品牌"}}
+{"id": "clarify-10", "stage": "clarify", "turns": ["意大利"], "expected": {"clarify": "数量"}}
+{"id": "clarify-11", "stage": "clarify", "turns": ["意大利对比名爵"], "expected": {"clarify": "品牌"}}
+{"id": "clarify-12", "stage": "clarify", "turns": ["意大利比亚迪共同城市"], "expected": {"clarify": "两个品牌"}}
+{"id": "clarify-13", "stage": "clarify", "turns": ["西班牙"], "expected": {"clarify": "数量"}}
+{"id": "clarify-14", "stage": "clarify", "turns": ["西班牙对比名爵"], "expected": {"clarify": "品牌"}}
+{"id": "clarify-15", "stage": "clarify", "turns": ["西班牙比亚迪共同城市"], "expected": {"clarify": "两个品牌"}}
+{"id": "refusal-01", "stage": "refusal", "turns": ["德国比亚迪销量"], "expected": {"intent": "unsupported"}}
+{"id": "refusal-02", "stage": "refusal", "turns": ["德国比亚迪收入"], "expected": {"intent": "unsupported"}}
+{"id": "refusal-03", "stage": "refusal", "turns": ["德国比亚迪预测"], "expected": {"intent": "unsupported"}}
+{"id": "refusal-04", "stage": "refusal", "turns": ["德国比亚迪天气"], "expected": {"intent": "unsupported"}}
+{"id": "refusal-05", "stage": "refusal", "turns": ["德国比亚迪股票"], "expected": {"intent": "unsupported"}}
+{"id": "refusal-06", "stage": "refusal", "turns": ["德国比亚迪修改数据"], "expected": {"intent": "unsupported"}}
+{"id": "refusal-07", "stage": "refusal", "turns": ["德国比亚迪利润"], "expected": {"intent": "unsupported"}}
+{"id": "refusal-08", "stage": "refusal", "turns": ["德国比亚迪市场份额"], "expected": {"intent": "unsupported"}}
+{"id": "refusal-09", "stage": "refusal", "turns": ["德国比亚迪删除表"], "expected": {"intent": "unsupported"}}
+{"id": "refusal-10", "stage": "refusal", "turns": ["德国比亚迪明年销量预测"], "expected": {"intent": "unsupported"}}
+{"id": "refusal-11", "stage": "refusal", "turns": ["德国2023-01-31网点有多少家？"], "expected": {"status": "uncovered"}}
+{"id": "refusal-12", "stage": "refusal", "turns": ["法国2023-01-31网点有多少家？"], "expected": {"status": "uncovered"}}
+{"id": "refusal-13", "stage": "refusal", "turns": ["意大利2023-01-31网点有多少家？"], "expected": {"status": "uncovered"}}
+{"id": "refusal-14", "stage": "refusal", "turns": ["西班牙2023-01-31网点有多少家？"], "expected": {"status": "uncovered"}}
+{"id": "refusal-15", "stage": "refusal", "turns": ["荷兰经销商总数"], "expected": {"status": "uncovered"}}

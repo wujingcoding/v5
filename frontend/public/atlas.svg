@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 410" fill="none">
+<defs>
+  <pattern id="blocks" width="88" height="78" patternUnits="userSpaceOnUse">
+   <path fill="#24524D" d="M2 2h41v31H2zM47 2h39v31H47zM2 39h84v37H2z"/>
+   <path stroke="#416B64" stroke-width="1.2" d="M11 10h23v14H11zM56 10h19v14H56zM9 49h66v17H9z"/>
+  </pattern>
+  <g id="block">
+   <path fill="#265f55" d="M0 0 33 16V-44L0-60z"/><path fill="#70ae8d" d="M33 16 66 0v-60L33-44z"/><path fill="#a1d1ac" d="M0-60 33-76 66-60 33-44z"/>
+   <path stroke="#154a44" stroke-width="4" d="m3-47 27 13m-27 2 27 13m-27 2L30-4m6-29 27-13M36-18 63-31M36-4 63-17"/>
+  </g>
+  <g id="pin">
+    <ellipse fill="#0a302e" rx="23" ry="10"/><ellipse fill="#9ff8c0" rx="12" ry="5"/>
+    <path fill="#b6f5bd" d="M0-4C-17-25-32-39-32-58a32 32 0 1 1 64 0C32-40 17-25 0-4"/>
+    <circle cx="0" cy="-58" r="12" fill="#12534a"/>
+  </g>
+</defs>
+<g transform="matrix(.81 .41 -.81 .41 358 46)">
+ <rect width="433" height="433" fill="#214a44" stroke="#0c302e" stroke-width="8"/>
+ <rect width="433" height="433" fill="url(#blocks)" stroke="#5f9b83" stroke-width="2"/>
+ <path d="M330 0v100Q330 170 375 170T420 290V433" stroke="#092e31" stroke-width="48"/>
+ <path d="M171 0v152q0 42 43 42h37q32 0 32 42v197M0 270h158q40 0 40 40v123" stroke="#0f3c35" stroke-width="14"/>
+ <path d="M0 270h80V115h170v155h110v120h73" stroke="#cefca9" stroke-width="5" stroke-dasharray="8 5"/>
+</g>
+<use href="#block" x="351" y="115"/><use href="#block" x="390" y="135"/><use href="#block" x="313" y="138"/>
+<use href="#block" transform="translate(140 205) scale(.78)"/><use href="#block" transform="translate(164 219) scale(.85)"/>
+<use href="#block" transform="translate(516 217) scale(1.1 1.3)"/><use href="#block" x="469" y="238"/>
+<use href="#block" transform="translate(332 296) scale(.7)"/><use href="#block" transform="translate(292 312) scale(.8)"/>
+<use href="#pin" transform="translate(204 189) scale(.68)"/><use href="#pin" transform="translate(470 196)"/><use href="#pin" transform="translate(430 304) scale(.7)"/>
+</svg>
